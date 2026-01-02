@@ -1,16 +1,31 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Mohamerabee98/Mohamerabee98** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="600"/>
 
-Here are some ideas to get you started:
+<h1>🔥 Mohamed Rabee 🔥</h1>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<h3>⚡ FULL STACK WEB DEVELOPER ⚡</h3>
+
+🚀 React • Next.js • Node.js • Express • MongoDB • MySQL  
+
+</div>
+
+---
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=MohamedRabee&label=PROFILE+VIEWS&color=red&style=for-the-badge"/>
+  <img src="https://img.shields.io/github/followers/MohamedRabee?style=for-the-badge&color=black"/>
+</p>
+
+---
+
+## 🧠 WHO AM I?
+
+```js
+const MohamedRabee = {
+  role: "Full Stack Developer",
+  mindset: "Problem Solver",
+  focus: ["Clean Code", "Performance", "Scalable Systems"],
+  techLove: ["React", "Node.js", "Databases"],
+  funFact: "I turn coffee into production-ready apps ☕🔥"
+}
